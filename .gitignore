@@ -1,0 +1,42 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Spring Boot
+*.log
+logs/
+
+# Environment / secrets — NUNCA commitar
+.env
+*.env
+application-local.yml
+application-secret.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes locais
+docker-volumes/
